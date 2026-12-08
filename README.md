@@ -1,4 +1,7 @@
-### Développeur indépendant
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/signature-noir.svg">
+  <img src="./assets/signature-ivoire.svg" alt="Soma Brosseau. Sites web, SaaS et automatisation." width="100%">
+</picture>
 
 Je crée des sites web et des applications. Ce qui m’intéresse : rendre une demande de devis ou une réservation plus simple, et automatiser les tâches qui se répètent.
 
